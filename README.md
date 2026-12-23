@@ -4,8 +4,8 @@ A two-page Power BI dashboard built on the Olist Brazilian E-Commerce public dat
 
 ## Screenshots
 
-![Overview page](screenshots/page1_overview.png)
-![Delivery page](screenshots/page2_delivery.png)
+![Overview page](screenshots/Overview page.png)
+![Delivery page](screenshots/Delivery page.png)
 
 ## Questions the dashboard answers
 
